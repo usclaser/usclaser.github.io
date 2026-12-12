@@ -1,7 +1,7 @@
 ---
 name: Moises Mata
 role: Ph.D. Student
-website: https://moises-mata.com
+website: https://moisesmata.github.io
 image: /assets/images/people/moises_mata.jpg
 order: 1
 category: phd
